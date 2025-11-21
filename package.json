@@ -1,0 +1,60 @@
+{
+	"name": "plan-s-backend",
+	"version": "1.0.0",
+	"description": "Backend proxy server for Plan-S satellite tracking system",
+	"main": "dist/index.js",
+	"scripts": {
+		"dev": "nodemon --exec ts-node src/index.ts",
+		"build": "tsc",
+		"start": "node dist/index.js",
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"lint": "biome lint ./src",
+		"lint:fix": "biome lint --write ./src",
+		"format": "biome format ./src",
+		"format:fix": "biome format --write ./src",
+		"check": "biome check ./src",
+		"check:fix": "biome check --write ./src"
+	},
+	"keywords": [
+		"satellite",
+		"space-track",
+		"celestrak",
+		"tle",
+		"backend"
+	],
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"@types/ioredis": "^4.28.10",
+		"@types/node-cron": "^3.0.11",
+		"@types/uuid": "^10.0.0",
+		"axios": "^1.13.2",
+		"bcryptjs": "^3.0.3",
+		"cookie-parser": "^1.4.7",
+		"cors": "^2.8.5",
+		"dotenv": "^17.2.3",
+		"express": "^5.1.0",
+		"express-rate-limit": "^8.2.1",
+		"helmet": "^8.1.0",
+		"ioredis": "^5.8.2",
+		"jsonwebtoken": "^9.0.2",
+		"node-cron": "^4.2.1",
+		"redis": "^5.9.0",
+		"satellite.js": "^6.0.1",
+		"socket.io": "^4.8.1",
+		"uuid": "^13.0.0",
+		"zod": "^4.1.12"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.3.5",
+		"@types/bcryptjs": "^2.4.6",
+		"@types/cookie-parser": "^1.4.10",
+		"@types/cors": "^2.8.19",
+		"@types/express": "^5.0.5",
+		"@types/jsonwebtoken": "^9.0.10",
+		"@types/node": "^24.10.1",
+		"nodemon": "^3.1.11",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.9.3"
+	}
+}
